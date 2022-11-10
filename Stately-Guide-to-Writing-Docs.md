@@ -1,0 +1,1 @@
+Hello and thank you for your interest in contributing to the Stately docs!
