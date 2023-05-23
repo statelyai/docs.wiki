@@ -1,0 +1,8 @@
+* [Intro](https://github.com/statelyai/docs/wiki)
+* [Site structure](https://github.com/statelyai/docs/wiki/Site-structure)
+* [Structuring pages](https://github.com/statelyai/docs/wiki/Page-structure)
+## Types of content
+* [How tos](https://github.com/statelyai/docs/wiki/How-tos)
+* [Code blocks](https://github.com/statelyai/docs/wiki/Code-blocks)
+* [Images](https://github.com/statelyai/docs/wiki/Images)
+* [Admonitions (tip boxes)](https://github.com/statelyai/docs/wiki/Admonitions-(tip-boxes))
