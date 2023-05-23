@@ -8,3 +8,5 @@
 * [Code blocks](https://github.com/statelyai/docs/wiki/Code-blocks)
 * [Images](https://github.com/statelyai/docs/wiki/Images)
 * [Admonitions (tip boxes)](https://github.com/statelyai/docs/wiki/Admonitions-(tip-boxes))
+## Tips and tricks
+* [Canonical URLs](https://github.com/statelyai/docs/wiki/Canonical-URLs)
