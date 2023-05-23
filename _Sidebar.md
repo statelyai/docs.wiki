@@ -1,5 +1,6 @@
 ## How the docs works
 * [Intro](https://github.com/statelyai/docs/wiki)
+* [Guiding principles](https://github.com/statelyai/docs/wiki/Guiding-principles)
 * [Site structure](https://github.com/statelyai/docs/wiki/Site-structure)
 ## Writing docs
 * [Structuring pages](https://github.com/statelyai/docs/wiki/Page-structure)
