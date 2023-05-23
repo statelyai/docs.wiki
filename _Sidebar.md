@@ -10,6 +10,7 @@
 * [Images](https://github.com/statelyai/docs/wiki/Images)
 * [Embed machines](https://github.com/statelyai/docs/wiki/Embed-Stately-Studio-machines)
 * [Admonitions (tip boxes)](https://github.com/statelyai/docs/wiki/Admonitions-(tip-boxes))
+* [Tabs](https://github.com/statelyai/docs/wiki/Tabs)
 * [“Skip down” link](https://github.com/statelyai/docs/wiki/“Skip-down”-link)
 ## Tips and tricks
 * [Canonical URLs](https://github.com/statelyai/docs/wiki/Canonical-URLs)
