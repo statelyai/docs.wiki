@@ -4,6 +4,8 @@
 * [Site structure](https://github.com/statelyai/docs/wiki/Site-structure)
 ## Writing docs
 * [Structuring pages](https://github.com/statelyai/docs/wiki/Page-structure)
+## Writing blog posts
+* [Structuring blog posts](https://github.com/statelyai/docs/wiki/Writing-blog-posts)
 ## Types of content
 * [How tos](https://github.com/statelyai/docs/wiki/How-tos)
 * [Code blocks](https://github.com/statelyai/docs/wiki/Code-blocks)
