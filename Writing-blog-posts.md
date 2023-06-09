@@ -28,7 +28,7 @@ description: We’re excited to announce the beta release of XState v5 and relat
 tags: [xstate, xstate v5, announcement, beta]
 authors: [david]
 slug: announcing-xstate-v5-beta
-image: share.png
+image: /blog/announcing-xstate-v5-beta/share.png
 date: 2023-05-25
 ---
 ```
@@ -39,7 +39,7 @@ In the future, we’ll automate the creation of these images. For now we do them
 
 1. Create a new image using the Figma template.
 2. Compress the image and save as `share.png` in the blog post’s folder.
-3. Include `image: share.png` in the blog post’s frontmatter.
+3. Include `image: /blog/[slug]/share.png` in the blog post’s frontmatter. For example: `/blog/announcing-xstate-v5-beta/share.png`.
 
 ## Truncate
 
