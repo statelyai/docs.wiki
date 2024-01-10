@@ -46,9 +46,9 @@ In the future, we’ll automate the creation of these images. For now we do them
 The truncate shortcode tells the post where to truncate the blog post for display on the [blog list page](https://stately.ai/blog).
 
 ```
-<!--truncate-->
+{/* truncate */}
 ```
 
-Everything above the `<!--truncate-->` will be shown on the blog list page. Everything below the `<!--truncate-->` will only be shown on the blog post itself. Try to keep the content above `<!--truncate-->` no shorter than two sentences and no longer than a paragraph.
+Everything above the `{/* truncate */}` will be shown on the blog list page. Everything below the `<!--truncate-->` will only be shown on the blog post itself. Try to keep the content above `{/* truncate */}` no shorter than two sentences and no longer than a paragraph.
 
-`<!--truncate-->` can be used inline inside a paragraph, or on its own line after a paragraph.
+`{/* truncate */}` can be used inline inside a paragraph, or on its own line after a paragraph.
